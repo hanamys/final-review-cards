@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# 导出的复习备份可能包含个人配置，切勿提交到公开仓库
+*备份*.json
+*backup*.json
